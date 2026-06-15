@@ -14,8 +14,8 @@
     "cert:gen-test": "bash scripts/gen-test-cert.sh"
   },
   "devDependencies": {
-    "prettier": "^3.3.3",
-    "typescript": "^5.6.3"
+    "prettier": "^3.8.4",
+    "typescript": "^6.0.3"
   },
   "engines": {
     "node": ">=20.11.0 <21"
